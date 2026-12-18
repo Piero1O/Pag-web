@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://easyai.com-eia.workers.dev/sitemap.xml
